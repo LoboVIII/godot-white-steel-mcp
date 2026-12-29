@@ -7,5 +7,5 @@
   },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Relay"] }],
   // Para esquecer o segredo registrado, mude o numero e publique de novo.
-  "vars": { "INSTANCE": "1" }
+"vars": { "INSTANCE": "2" }
 }
